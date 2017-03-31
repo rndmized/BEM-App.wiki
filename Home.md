@@ -1,1 +1,1 @@
-Welcome to the BEM-App wiki!
+![ALex](http://library.gmit.ie/screens/gmitlogo.jpg)
