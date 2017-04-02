@@ -10,42 +10,58 @@ The client has been developed using [Ionic 2](http://ionic.io/2) framework. it p
 ***
 #### Login
 
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/login.PNG" width="225">
+| Screenshot |  LogIn|
+| ---      | ---       |
+| <img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/login.PNG" width="225"> | The login screen contains two input boxes to enter username and password. It also allows the user to register if he has no account yet by clicking on Create New Account.      |
+
+
 
 
 ***
 #### Register
 
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/register.PNG" width="225">
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/register%20OK.PNG" width="225">
+| Screenshot |  Register|
+| ---      | ---       |
+|<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/register.PNG" width="225"><img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/register%20OK.PNG" width="225">| TODO: Register|
 
 ***
 #### Main Menu
 
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/mainmenu.PNG" width="225">
+| Screenshot |  Main Menu|
+| ---      | ---       |
+|<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/mainmenu.PNG" width="225">|TODO: Main Menu|
 
 ***
 Place a Booking
 
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/booking.PNG" width="225">
+| Screenshot |  Book|
+| ---      | ---       |
+|<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/booking.PNG" width="225">|TODO:Booking|
 
 ***
 #### Managing Bookings
 
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/myBookings.PNG" width="225">
+| Screenshot |  Managing Bookings|
+| ---      | ---       |
+|<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/myBookings.PNG" width="225">|TODO:Manage Bookings|
 
 ***
 #### Booking Details
 
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/booking_details.PNG" width="225">
+| Screenshot |  Register|
+| ---      | ---       |
+|<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/booking_details.PNG" width="225">|TODO: Booking Details|
 
 ***
 #### Salon Details
 
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/salon_details_01.PNG" width="225">
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/salon_details_02.PNG" width="225">
+| Screenshot |  Salon Details|
+| ---      | ---       |
+|<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/salon_details_01.PNG" width="225"><img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/salon_details_02.PNG" width="225">|TODO:Salon Details|
 
 ***
 #### Reviewing a Salon
 
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/review.PNG" width="225">
+| Screenshot |  Reviewing a Salon|
+| ---      | ---       |
+|<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/review.PNG" width="225">|TODO: Review Salon|
