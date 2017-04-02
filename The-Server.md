@@ -2,7 +2,7 @@
 
 The server has been developed following the MEAN stack (see [Architecture](https://github.com/rndmized/BEM-App/wiki/Architecture)). The server application is built on top the ExpressJs module/framework, using Mongoose to connect and interact with mongo.
 
-The server side provides a set of routes where the http requests are handled an returns the adequate response while performs the required tasks to grant the client requests.
+The server side provides a set of routes where the http requests are handled and returns the adequate response while performs the required tasks to grant the client requests.
 
 ### Available routes
 
