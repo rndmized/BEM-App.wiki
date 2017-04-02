@@ -32,14 +32,20 @@ Place a Booking
 ***
 #### Managing Bookings
 
+<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/myBookings.PNG" width="225">
 
 ***
 #### Booking Details
 
+<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/booking_details.PNG" width="225">
 
 ***
 #### Salon Details
 
+<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/salon_details_01.PNG" width="225">
+<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/salon_details_02.PNG" width="225">
 
 ***
 #### Reviewing a Salon
+
+<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/review.PNG" width="225">
