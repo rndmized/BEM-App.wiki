@@ -23,11 +23,5 @@ Users will download the app to their device and register for usage. Through this
 
 ### [Server Side](https://github.com/rndmized/BEM-App/wiki/5.-The-Server)
 
-## Screenshots
-
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/login.PNG" width="225">
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/register.PNG" width="225">
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/mainmenu.PNG" width="225">
-<img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/booking.PNG" width="225">
 
 
