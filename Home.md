@@ -13,12 +13,16 @@ Users will download the app to their device and register for usage. Through this
 
 ## Index
 
-### []()
-### []()
-### []()
-### []()
-### []()
-### []()
+### [Requirements](https://github.com/rndmized/BEM-App/wiki/1.-Requirements-Document)
+
+### [Architecture](https://github.com/rndmized/BEM-App/wiki/2.-Architecture)
+
+### [Database Design](https://github.com/rndmized/BEM-App/wiki/3.-Database-Design)
+
+### [Client Side](https://github.com/rndmized/BEM-App/wiki/4.-The-Client)
+
+### [Server Side](https://github.com/rndmized/BEM-App/wiki/5.-The-Server)
+
 ## Screenshots
 
 <img src="https://github.com/rndmized/BEM-App/blob/master/Assets/Screenshots/login.PNG" width="225">
