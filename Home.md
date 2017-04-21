@@ -6,24 +6,21 @@
 
 # Best Ever Me App [Prototype]
 
-This app has been created as part of the BSC in Software Development at [GMIT](https://www.gmit.ie/) as a Third Year Project.
-
-This app aim is to provide a reverse auction mechanism for beauty services offered by the clients of [Best Ever Me](http://www.besteverme.ie).
-Users will download the app to their device and register for usage. Through this app consumer will be able to request services from several providers within a limited time frame specifying a time for acceptance to allow for traveling to the salon.
-
 ## Table of contents
 
-### [1. Introduction](https://github.com/rndmized/BEM-App/wiki/1.-Requirements-Document)
+#### [1. Introduction](https://github.com/rndmized/BEM-App/wiki/1.-Introduction)
 
-### [2. Requirements](https://github.com/rndmized/BEM-App/wiki/1.-Requirements-Document)
+#### [2. Overview](https://github.com/rndmized/BEM-App/wiki/2.-Overview)
 
-### [3. Architecture](https://github.com/rndmized/BEM-App/wiki/2.-Architecture)
+#### [3. Requirements](https://github.com/rndmized/BEM-App/wiki/3.-Requirements-Document)
 
-### [4. Database Design](https://github.com/rndmized/BEM-App/wiki/3.-Database-Design)
+#### [4. Architecture](https://github.com/rndmized/BEM-App/wiki/4.-Architecture)
 
-### [5. Client Side](https://github.com/rndmized/BEM-App/wiki/4.-The-Client)
+#### [5. Database Design](https://github.com/rndmized/BEM-App/wiki/5.-Database-Design)
 
-### [6. Server Side](https://github.com/rndmized/BEM-App/wiki/5.-The-Server)
+#### [6. Client Side](https://github.com/rndmized/BEM-App/wiki/6.-Client-Side)
+
+#### [7. Server Side](https://github.com/rndmized/BEM-App/wiki/7.-Server-Side)
 
 
 
